@@ -22,7 +22,7 @@ MOD_FILES := \
 	KodeUI/UIRectMask.cs	\
 	KodeUI/UIToggle.cs	\
 	KodeUI/UIToggleBase.cs	\
-	KodeUI/Loader.cs \
+	KodeUI/ResourceLoader.cs \
 	KodeUI/ImageLoader.cs	\
 	KodeUI/SpriteLoader.cs	\
 	KodeUI/Utils.cs	\
