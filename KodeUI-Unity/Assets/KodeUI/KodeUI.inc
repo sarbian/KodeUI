@@ -15,10 +15,10 @@ KodeUI = \
 	KodeUI/LayoutGroups.cs \
 	KodeUI/LayoutPanel.cs \
 	KodeUI/LineSeriesGraphic.cs \
-	KodeUI/Loader.cs \
 	KodeUI/OwnedTextures.cs \
 	KodeUI/PickArea.cs \
 	KodeUI/RectTransformExtensions.cs \
+	KodeUI/ResourceLoader.cs \
 	KodeUI/ScrollView.cs \
 	KodeUI/Skin.cs \
 	KodeUI/SpriteLoader.cs \
